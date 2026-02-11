@@ -1,8 +1,8 @@
-# 👨‍⚕️ Dr. Ahmad Hossain Al Hanafi — Specialist Physician & Healthcare Professional
+# 👨‍⚕️ Specialist Physician & Healthcare Professional
 
 ![Dr. Ahmad Hossain Al Hanafi Preview](assets/p.png)
 
-A professional, elegant, and fully responsive medical portfolio website for **Dr. Ahmad Hossain Al Hanafi**, a specialist physician with over 15 years of experience in internal medicine, cardiology, and preventive healthcare. This website serves as a digital presence for patients to learn about the doctor's qualifications, services, and book appointments seamlessly.
+A professional, elegant, and fully responsive medical portfolio website, a specialist physician with over 15 years of experience in internal medicine, cardiology, and preventive healthcare. This website serves as a digital presence for patients to learn about the doctor's qualifications, services, and book appointments seamlessly.
 
 ## ✨ Features
 
